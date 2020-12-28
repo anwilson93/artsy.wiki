@@ -1,4 +1,4 @@
-[[images/Screen Shot 2020-12-28 at 12.48.58 PM.png]]
+[images/Screen Shot 2020-12-28 at 2.18.15 PM.png]
 
 # Users
 
@@ -51,6 +51,7 @@
 | `price`           | float     | not null              |
 | `numberAvailable` | integer   |
 | `images`          | blob      | not null              |
+| `categories`      | varchar   |
 | `shopId`          | integer   | not null, foreign key |
 | `createdAt`       | datetime  | not null              |
 | `updatedAt`       | datetime  | not null              |

@@ -1,4 +1,4 @@
-[images/Screen Shot 2020-12-28 at 2.18.15 PM.png]
+[[images/Screen Shot 2020-12-28 at 2.18.15 PM.png]]
 
 # Users
 

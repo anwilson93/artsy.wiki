@@ -6,7 +6,7 @@
   - Users can create their own shop where they can list and sell their own art
   - Users can categorize their own art and provide descriptions
   - Users can add, or remove pictures of their art
-  - Users can add, or remove an art listing from their shop from their shop
+  - Users can add, or remove an art listing from their shop
   - Users can set the price they want to sell their art for
 
 - Shopping Cart
